@@ -1,0 +1,10 @@
+# Ignore คลังไฟล์และโฟลเดอร์ที่ไม่เกี่ยวข้อง
+AppData/
+Local Settings/
+My Documents/
+Desktop/
+Documents/
+Downloads/
+OneDrive/
+.vscode/
+node_modules/
